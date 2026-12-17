@@ -1,0 +1,11 @@
+{
+  "model": "muse-video-2",
+  "input": {
+    "prompt": "Starting from the opening frame, coastal dusk deepens around the stone lighthouse as wind whips sea mist across the rocky headland. The lighthouse keeper in a heavy wool coat raises the glowing brass lantern and turns steadily toward the churning Atlantic surf as the beacon beam sweeps overhead. Smooth handheld push-in from a wide coastal view to a medium shot. Sound: crashing ocean swells against cliff rocks, brisk coastal gale, and the quiet clink of the brass lantern.",
+    "image_urls": [
+      "https://storage.poyo.ai/models/muse-video-2/examples/muse-video-2-input-lighthouse-frame-ecc9faba6242.jpg"
+    ],
+    "duration": 5,
+    "resolution": "720p"
+  }
+}

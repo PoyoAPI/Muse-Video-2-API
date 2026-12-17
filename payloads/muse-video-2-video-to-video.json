@@ -1,0 +1,11 @@
+{
+  "model": "muse-video-2",
+  "input": {
+    "prompt": "Transform @Video1 into a fiery volcanic ash storm at sea while preserving the exact camera motion, vessel pitch, and the captain's posture and shouting action from @Video1. Replace the dark storm clouds and rain with glowing crimson ashfall, orange ember gusts, and molten reflections dancing across obsidian waves, turning the yellow oilskin soot-streaked under volcanic glow. Sound: deep volcanic rumble, roaring ember wind, hiss of ash striking ocean water, and the captain's urgent shout.",
+    "reference_video_urls": [
+      "https://storage.poyo.ai/models/muse-video-2/examples/muse-video-2-t2v-north-sea-storm-5s-568baa466444.mp4"
+    ],
+    "duration": 5,
+    "resolution": "720p"
+  }
+}

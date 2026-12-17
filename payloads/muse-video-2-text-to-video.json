@@ -1,0 +1,9 @@
+{
+  "model": "muse-video-2",
+  "input": {
+    "prompt": "Warm golden-hour sunlight pours through the tall windows of a coastal watchmaker workshop. An elderly craftsman in a linen apron holds a brass pocket watch up to a magnifying loupe, turns the crown until the gears catch, and smiles softly, saying, \"Every second tells a story.\" Slow push-in from a medium shot to a close-up of the ticking balance wheel as dust motes drift through the sunbeams. Sound: crisp mechanical ticking, quiet wooden floorboards, distant harbor gulls and gentle ocean surf.",
+    "duration": 5,
+    "resolution": "720p",
+    "aspect_ratio": "16:9"
+  }
+}

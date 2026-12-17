@@ -1,0 +1,8 @@
+{
+  "name": "poyo-muse-video-2-api-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  }
+}

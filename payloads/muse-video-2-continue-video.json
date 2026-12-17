@@ -1,0 +1,9 @@
+{
+  "model": "muse-video-2",
+  "input": {
+    "prompt": "Continue seamlessly from the final moment of the source clip as the trawler breaks out of the storm wall into a calm moonlit bay lined with warm harbor lights. The rough waves settle into silver ripples reflecting lantern glow from wooden piers while the captain exhales in relief at the helm. Smooth forward tracking shot gliding past the bow toward the peaceful harbor. Sound: storm wind fading to a gentle sea breeze, lapping harbor water, distant bell buoy, and quiet engine hum.",
+    "video_url": "https://storage.poyo.ai/models/muse-video-2/examples/muse-video-2-t2v-north-sea-storm-5s-568baa466444.mp4",
+    "duration": 5,
+    "resolution": "720p"
+  }
+}

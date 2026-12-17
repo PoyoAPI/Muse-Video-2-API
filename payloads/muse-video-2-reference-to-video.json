@@ -1,0 +1,16 @@
+{
+  "model": "muse-video-2",
+  "input": {
+    "prompt": "Inside the warmly lit vintage vacuum-tube workshop from @Image2, the artisan from @Image1 wearing brass magnifying goggles and a leather apron lifts a delicate golden clockwork hummingbird off the workbench. As its filigree wings whir to life and hover above the glowing tubes, @Image1 looks toward the camera and speaks in the voice of @Audio1: \"Every detail takes patience and steady hands.\" Smooth dolly-in around the workbench keeping @Image1 and @Image2 consistent. Sound: natural speech matching @Audio1, delicate mechanical whirring, and the soft hum of glass tubes.",
+    "reference_image_urls": [
+      "https://storage.poyo.ai/models/muse-video-2/examples/muse-video-2-input-artisan-portrait-86f41cfa8c93.jpg",
+      "https://storage.poyo.ai/models/muse-video-2/examples/muse-video-2-input-workshop-scene-a8621274fcab.jpg"
+    ],
+    "reference_audio_urls": [
+      "https://storage.poyo.ai/models/muse-video-2/examples/muse-video-2-input-artisan-voice-5a0d41bb5c81.mp3"
+    ],
+    "duration": 6,
+    "resolution": "720p",
+    "aspect_ratio": "16:9"
+  }
+}
